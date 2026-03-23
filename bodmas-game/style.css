@@ -1,0 +1,150 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #dbeafe, #fef3c7);
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+header h1 {
+  font-size: 36px;
+  color: #1e3a8a;
+  margin-bottom: 10px;
+}
+
+header p {
+  font-size: 18px;
+  color: #374151;
+}
+
+.card {
+  background: white;
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.hidden {
+  display: none;
+}
+
+input {
+  width: 100%;
+  max-width: 300px;
+  padding: 12px;
+  margin: 15px 0;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  font-size: 16px;
+}
+
+.level-buttons button,
+.controls button,
+#end-screen button,
+.card button {
+  padding: 12px 18px;
+  margin: 8px;
+  border: none;
+  border-radius: 10px;
+  background: #2563eb;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.level-buttons button:hover,
+.controls button:hover,
+#end-screen button:hover,
+.card button:hover {
+  background: #1d4ed8;
+}
+
+.top-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  font-weight: bold;
+  color: #111827;
+}
+
+.expression-box {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.expression {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 28px;
+  margin-top: 15px;
+}
+
+.token {
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: #e5e7eb;
+  min-width: 50px;
+  text-align: center;
+}
+
+.operator {
+  background: #fde68a;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.operator:hover {
+  transform: scale(1.05);
+  background: #fcd34d;
+}
+
+.correct {
+  background: #86efac !important;
+}
+
+.wrong {
+  background: #fca5a5 !important;
+}
+
+.message-box {
+  text-align: center;
+  font-size: 18px;
+  margin: 15px 0;
+  color: #1f2937;
+}
+
+.instructions {
+  margin-top: 15px;
+  color: #374151;
+  line-height: 1.6;
+}
+
+#leaderboard {
+  margin-top: 15px;
+}
+
+.score-item {
+  padding: 10px;
+  border-bottom: 1px solid #e5e7eb;
+  font-size: 16px;
+}
